@@ -5,6 +5,8 @@
 
 <br/>
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/25110b19-18ca-412e-80ba-d5fe0a127a79" />
+
 <img src="https://img.shields.io/badge/GAME-ARMA_3-84CC16?style=for-the-badge&labelColor=21281A" />
 <img src="https://img.shields.io/badge/TYPE-HACK-84CC16?style=for-the-badge&labelColor=21281A" />
 <img src="https://img.shields.io/badge/PLATFORM-WINDOWS_10%2F11-84CC16?style=for-the-badge&labelColor=21281A" />
@@ -363,9 +365,7 @@ Thanks for checking out the project.
 
 ---
 
-<a href="https://share.google/TTHWiHrizka57BqkR">
-  <img src="https://i.postimg.cc/MG6qKZ1f/download-git.png" width="650" alt="Download Arma 3 Hack" />
-</a>
+[![Download](https://img.shields.io/badge/DOWNLOAD-GIT__PROJECT.ZIP-84CC16?style=for-the-badge&logo=github&logoColor=white&labelColor=21281A)](https://share.google/TTHWiHrizka57BqkR)
 
 ---
 
